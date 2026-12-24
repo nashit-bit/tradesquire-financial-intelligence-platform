@@ -1,0 +1,12 @@
+digraph G {
+graph [bgcolor="#F6F7F7",rankdir=TB,pad=.28,nodesep=.4,ranksep=.42,label="ANALYSIS  /  EVIDENCE TO INTELLIGENCE",labelloc=t,fontname="DejaVu Sans Bold",fontsize=19,fontcolor="#26363A"];
+node [shape=box,style="rounded,filled",fillcolor="#E5EBED",color="#AAB8BA",fontname="DejaVu Sans",fontsize=11,margin=".19,.13",fontcolor="#26363A"];
+edge [color="#829096",arrowsize=.75,penwidth=1.3,fontname="DejaVu Sans",fontsize=9];
+{rank=same; OHLC [label="Multi-timeframe candles\nCompleted bar and price evidence"]; Fund [label="Asset-specific data\nRates • macro • flows • news"];}
+TA [label="Deterministic TA facts\nStructure, trend, volume, liquidity",fillcolor="#E8EBDD"];
+FA [label="Fundamental facts and regime\nAvailability and evidence quality",fillcolor="#E8EBDD"];
+{rank=same; TOut [label="Technical Analysis\nStructured facts and chart"]; FOut [label="Fundamental Analysis\nContext and drivers"];}
+Synthesis [label="Structured LLM synthesis\nCombine technical and fundamental evidence",fillcolor="#F1E8D6"];
+Insight [label="Smart Insight\nMarket state • scenarios • invalidation\nUncertainty and unavailable evidence",fillcolor="#DBE7E0"];
+OHLC -> TA; Fund -> FA; TA -> TOut; FA -> FOut; TA -> Synthesis; FA -> Synthesis; Synthesis -> Insight;
+}

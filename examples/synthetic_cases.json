@@ -1,0 +1,28 @@
+[
+  {
+    "case": "fictional upward zone",
+    "side": "bullish", "zone": [100, 102], "quote": 105, "stop": 98,
+    "targets": [{"price": 109, "label": "reference B"}, {"price": 106, "label": "reference A"}, {"price": 101, "label": "behind reference"}],
+    "obstacles": [{"price": 104, "label": "intervening structure"}],
+    "spacing_r": 0.75
+  },
+  {
+    "case": "fictional downward zone",
+    "side": "bearish", "zone": [50, 52], "quote": 51, "stop": 54,
+    "targets": [{"price": 47, "label": "reference A"}, {"price": 43, "label": "reference B"}],
+    "obstacles": [{"price": 45, "label": "later structure"}],
+    "spacing_r": 0.75
+  },
+  {
+    "case": "invalid stop on wrong side",
+    "side": "bullish", "zone": [100, 102], "quote": 101, "stop": 104,
+    "targets": [{"price": 110, "label": "reference A"}], "obstacles": [],
+    "spacing_r": 0.75
+  },
+  {
+    "case": "no usable target",
+    "side": "bearish", "zone": [50, 52], "quote": 48, "stop": 54,
+    "targets": [{"price": 51, "label": "behind reference"}], "obstacles": [],
+    "spacing_r": 0.75
+  }
+]

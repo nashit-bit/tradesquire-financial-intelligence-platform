@@ -1,0 +1,78 @@
+[
+  {
+    "case": "fictional upward zone",
+    "status": "geometry_valid",
+    "side": "bullish",
+    "reference_state": "approaching_zone_reference",
+    "entry_reference": 102.0,
+    "stop_reference": 98.0,
+    "targets": [
+      {
+        "price": 106.0,
+        "label": "reference A",
+        "reward_to_risk": 1.0
+      },
+      {
+        "price": 109.0,
+        "label": "reference B",
+        "reward_to_risk": 1.75
+      }
+    ],
+    "nearest_obstacle": {
+      "price": 104.0,
+      "label": "intervening structure"
+    },
+    "obstacle_before_first_target": true,
+    "reason": "hypothetical_geometry_only"
+  },
+  {
+    "case": "fictional downward zone",
+    "status": "geometry_valid",
+    "side": "bearish",
+    "reference_state": "quote_inside_zone",
+    "entry_reference": 51.0,
+    "stop_reference": 54.0,
+    "targets": [
+      {
+        "price": 47.0,
+        "label": "reference A",
+        "reward_to_risk": 1.33
+      },
+      {
+        "price": 43.0,
+        "label": "reference B",
+        "reward_to_risk": 2.67
+      }
+    ],
+    "nearest_obstacle": {
+      "price": 45.0,
+      "label": "later structure"
+    },
+    "obstacle_before_first_target": false,
+    "reason": "hypothetical_geometry_only"
+  },
+  {
+    "case": "invalid stop on wrong side",
+    "status": "invalid_geometry",
+    "side": "bullish",
+    "reference_state": "quote_inside_zone",
+    "entry_reference": 101.0,
+    "stop_reference": 104.0,
+    "targets": [],
+    "nearest_obstacle": null,
+    "obstacle_before_first_target": null,
+    "reason": "stop_not_on_invalidation_side"
+  },
+  {
+    "case": "no usable target",
+    "status": "no_directional_target",
+    "side": "bearish",
+    "reference_state": "approaching_zone_reference",
+    "entry_reference": 50.0,
+    "stop_reference": 54.0,
+    "targets": [],
+    "nearest_obstacle": null,
+    "obstacle_before_first_target": null,
+    "reason": "no_valid_supplied_target"
+  }
+]

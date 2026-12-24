@@ -1,0 +1,12 @@
+digraph G {
+graph [bgcolor="#F6F7F7",rankdir=TB,pad=.28,nodesep=.40,ranksep=.42,label="AI INTELLIGENCE  /  RESEARCH AND DELIVERY",labelloc=t,fontname="DejaVu Sans Bold",fontsize=19,fontcolor="#26363A"];
+node [shape=box,style="rounded,filled",fillcolor="#E5EBED",color="#AAB8BA",fontname="DejaVu Sans",fontsize=11,margin=".19,.12",fontcolor="#26363A"];
+edge [color="#829096",arrowsize=.75,penwidth=1.3,fontname="DejaVu Sans",fontsize=9];
+{rank=same; Evidence [label="Structured market evidence\nTechnical and fundamental facts"]; Schedule [label="Session and economic calendar\nUpcoming / released events"];}
+Context [label="Context packet\nMarket state • freshness • event risk",fillcolor="#E8EBDD"];
+{rank=same; Model [label="Specialised LLM tasks\nScreen • synthesise • review",fillcolor="#F1E8D6"]; Event [label="Event notification path\nSchedule and release figures",fillcolor="#E8EBDD"];}
+Checks [label="Structured output and presentation\nInterpretation distinct from input facts"];
+{rank=same; Brief [label="Daily Market Brief\nSession-aware context",fillcolor="#DBE7E0"]; Analysis [label="Smart Insight / trade review\nConditional explanation",fillcolor="#DBE7E0"]; Alert [label="Pre-/post-release alert\nTime, figures and relevance",fillcolor="#DBE7E0"];}
+Telegram [label="Telegram and report delivery"];
+Evidence->Context; Schedule->Context; Schedule->Event; Context->Model; Model->Checks; Context->Checks; Checks->Brief; Checks->Analysis; Event->Alert; Brief->Telegram; Analysis->Telegram; Alert->Telegram;
+}

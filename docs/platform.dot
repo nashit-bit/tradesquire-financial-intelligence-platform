@@ -1,0 +1,14 @@
+digraph G {
+graph [bgcolor="#F6F7F7",rankdir=TB,pad=.3,nodesep=.36,ranksep=.44,label="TRADESQUIRE  /  PLATFORM ARCHITECTURE",labelloc=t,fontname="DejaVu Sans Bold",fontsize=19,fontcolor="#26363A"];
+node [shape=box,style="rounded,filled",fillcolor="#E5EBED",color="#AAB8BA",fontname="DejaVu Sans",fontsize=11,margin=".18,.13",fontcolor="#26363A"];
+edge [color="#829096",arrowsize=.75,penwidth=1.3,fontname="DejaVu Sans",fontsize=9];
+{rank=same; Price [label="Market data APIs\nCandles and prices"]; Macro [label="Fundamental APIs\nRates • flows • positioning"]; Events [label="Calendar and news APIs\nEvents and reports"];}
+Input [label="Normalise and assemble evidence\nInstrument mapping • availability • cache",width=4.7];
+{rank=same; TA [label="Technical analysis\nMulti-timeframe structure"]; FA [label="Fundamental analysis\nAsset-specific context"]; E [label="Event context\nCalendar and news"];}
+Facts [label="Structured financial evidence\nTechnical • fundamental • event context",fillcolor="#E8EBDD",width=4.7];
+{rank=same; Smart [label="Smart Insight\nIntegrated interpretation",fillcolor="#F1E8D6"]; Scan [label="Trade discovery\nConditional setup and review",fillcolor="#F1E8D6"]; Brief [label="Daily intelligence\nBriefs and alerts",fillcolor="#F1E8D6"];}
+State [label="Workflow state\nWatch • review • approval",fillcolor="#E8EBDD"];
+{rank=same; Telegram [label="Telegram interface\nAnalysis • reports • alerts",fillcolor="#DBE7E0"]; Exec [label="Separate execution interface\nApproval and risk infrastructure",fillcolor="#F3E7E3"];}
+Price->Input;Macro->Input;Events->Input;Input->TA;Input->FA;Input->E;TA->Facts;FA->Facts;E->Facts;
+Facts->Smart;Facts->Scan;Facts->Brief;Smart->Telegram;Brief->Telegram;Scan->State;State->Telegram;State->Exec;
+}
