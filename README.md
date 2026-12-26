@@ -9,7 +9,7 @@ TradeSquire was built to bring a discretionary trader's research workflow into o
 
 Development is currently paused due to funding and resource constraints. The project remains open to strategic collaboration and further development.
 
-[Watch the original product walkthrough](https://tradesquire-labs.royal-seal-7570.chatgpt.site/tradesquire/#walkthrough) · [Explore the portfolio case study](https://tradesquire-labs.royal-seal-7570.chatgpt.site/tradesquire/) · [Run the public legacy module](#run-the-public-legacy-module)
+[Watch the original product walkthrough](https://tradesquire.ai/tradesquire/#walkthrough) · [Explore the portfolio case study](https://tradesquire.ai/tradesquire/) · [Run the public legacy module](#run-the-public-legacy-module)
 
 ![TradeSquire platform architecture](docs/platform.png)
 
@@ -70,7 +70,7 @@ A candidate is **not** an executed order. Data unavailability, an invalid setup,
 
 Scheduled briefings collect session context, market-specific observations, macro drivers and economic event risk. The LLM assists with interpretation and structured explanations; it is not treated as the source of price or release facts. The separate economic event workflow supports pre-release and post-release notifications.
 
-[View original Daily Market Brief — 15 December 2026](https://tradesquire-labs.royal-seal-7570.chatgpt.site/tradesquire/daily-brief.html). Historical generated output; not a live report or a recommendation.
+[View original Daily Market Brief — 15 December 2026](https://tradesquire.ai/tradesquire/daily-brief). Historical generated output; not a live report or a recommendation.
 
 The MarketSquire project explores a related intelligence problem in a separate ongoing prototype. TradeSquire presents the broader integrated product and its earlier intelligence features; the two projects are not claimed to be independent production services.
 
